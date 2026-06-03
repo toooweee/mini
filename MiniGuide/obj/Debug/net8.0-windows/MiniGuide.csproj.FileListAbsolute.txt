@@ -37,3 +37,9 @@ C:\Users\bypro\RiderProjects\MiniGuide\MiniGuide\obj\Debug\net8.0-windows\refint
 C:\Users\bypro\RiderProjects\MiniGuide\MiniGuide\obj\Debug\net8.0-windows\MiniGuide.pdb
 C:\Users\bypro\RiderProjects\MiniGuide\MiniGuide\obj\Debug\net8.0-windows\MiniGuide.genruntimeconfig.cache
 C:\Users\bypro\RiderProjects\MiniGuide\MiniGuide\obj\Debug\net8.0-windows\ref\MiniGuide.dll
+C:\Users\bypro\RiderProjects\MiniGuide\MiniGuide\obj\Debug\net8.0-windows\Views\LoginWindow.g.cs
+C:\Users\bypro\RiderProjects\MiniGuide\MiniGuide\obj\Debug\net8.0-windows\Views\LoginWindow.baml
+C:\Users\bypro\RiderProjects\MiniGuide\MiniGuide\obj\Debug\net8.0-windows\Views\AdminWindow.g.cs
+C:\Users\bypro\RiderProjects\MiniGuide\MiniGuide\obj\Debug\net8.0-windows\Views\ClientWindow.g.cs
+C:\Users\bypro\RiderProjects\MiniGuide\MiniGuide\obj\Debug\net8.0-windows\Views\AdminWindow.baml
+C:\Users\bypro\RiderProjects\MiniGuide\MiniGuide\obj\Debug\net8.0-windows\Views\ClientWindow.baml

@@ -6,7 +6,32 @@
         xmlns:local="clr-namespace:MiniGuide.Views"
         mc:Ignorable="d"
         Title="LoginWindow" Height="450" Width="800">
-    <Grid>
+    <Grid Margin="10">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition/>
+            <RowDefinition/>
+            <RowDefinition/>
+        </Grid.RowDefinitions>
         
+        <StackPanel Grid.Row="0" MaxWidth="500">
+            <TextBlock Text="Аутентификация" TextAlignment="Center" FontSize="20"/>
+        </StackPanel>
+        
+        <StackPanel Grid.Row="1" MaxWidth="500" VerticalAlignment="Center">
+            <TextBlock Text="Логин"/>
+            <TextBox Text="{Binding Login, UpdateSourceTrigger=PropertyChanged}"/>
+            
+            <TextBlock Text="Пароль" Margin="0,10,0,0"/>
+            <TextBox Text="{Binding Password, UpdateSourceTrigger=PropertyChanged}"/>
+        </StackPanel>
+        
+        <StackPanel Grid.Row="2" MaxWidth="500" Margin="0,10,0,0">
+            <TextBlock TextAlignment="Center" Foreground="Red" Text="{Binding ErrorMessage}"/>
+        </StackPanel>
+        
+        <StackPanel Grid.Row="3"  MaxWidth="500" Margin="0,0,0,0">
+            <Button Content="Войти" Command="{Binding SignInCommand }"/>
+        </StackPanel>
     </Grid>
 </Window>

@@ -16,12 +16,12 @@
         <StackPanel Grid.Row="0" Orientation="Horizontal">
             <Image Source="../Resources/Icon.png" Width="40" Height="40"/>
             <TextBlock Text="ООО Обувь" VerticalAlignment="Center" FontSize="18" FontWeight="Bold"/>
-            <Button Content="Войти" VerticalAlignment="Center"/>
+            <Button Content="Войти" VerticalAlignment="Center" Command="{Binding LoginCommand}"/>
         </StackPanel>
         
         <StackPanel Grid.Row="1" Margin="0,10">
             <TextBlock Text="Каталог продуктов" FontSize="16"/>
-            <DataGrid Margin="0,10"/>
+            <DataGrid Margin="0,10" ItemsSource="{Binding DisplayedProducts}" IsReadOnly="True"/>
         </StackPanel>
         
         <StackPanel Grid.Row="2" Orientation="Horizontal">
